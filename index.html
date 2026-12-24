@@ -58,8 +58,11 @@ nav{display:flex;gap:4px}nav a{color:#fff;text-decoration:none;font-size:15px;pa
 .ties{list-style:none;margin:34px 0 0;padding:0}.ties li{position:relative;padding:0 0 22px 34px}.ties li::before{content:"";position:absolute;left:0;top:9px;width:14px;height:14px;border-radius:50%;background:#fff}.ties li::after{content:"";position:absolute;left:6px;top:26px;bottom:-6px;width:2px;background:rgba(255,255,255,.5)}.ties li:last-child::after{display:none}.ties li:last-child::before{background:var(--dawn)}
 .ties b{display:block;font-size:19px;line-height:1.5}
 
-.arch{display:block;width:100%;height:auto;margin-top:40px}
-.arch text{font:700 21px "Noto Sans JP",sans-serif;fill:var(--ink);text-anchor:middle}.arch .s{font-weight:400;font-size:16px;fill:var(--sub)}
+.bridge{position:relative;margin:44px 0 0;border-radius:16px;overflow:hidden;color:#fff;background:#0a1230}
+.bridge img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:50% 60%}
+.bridge figcaption span{position:absolute;line-height:1.5;font-size:16px;text-shadow:0 1px 10px #050b1c,0 0 3px #050b1c}.bridge b{display:block;font-size:clamp(20px,2.3vw,28px);line-height:1.4}
+.bridge .me{left:50.8%;top:31%;transform:translateX(-50%);font-weight:900;font-size:clamp(20px,2.7vw,34px)!important;white-space:nowrap}
+.bridge .l{left:3.5%;bottom:9%}.bridge .r{right:3.5%;bottom:9%;text-align:right}
 .plan{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.plan li{border-top:4px solid var(--navy);padding-top:16px}.plan p{color:var(--sub);font-size:16px;margin-top:6px;line-height:1.75}
 .nb{margin-top:26px;color:var(--sub);font-size:15px}
 
@@ -69,8 +72,7 @@ footer{background:#050b1c;color:var(--sky);font-size:14px;line-height:1.8;paddin
 
 @media(max-width:960px){nav a:not(:last-child){display:none}.about,.feat{grid-template-columns:1fr}.do{grid-template-columns:1fr 1fr}.ev,.more{grid-template-columns:1fr 1fr}.feat img{min-height:0;aspect-ratio:16/8}}
 @media(max-width:620px){body{font-size:16px}header .w{gap:8px}.logo{font-size:14px;gap:9px}.logo img{width:62px}.logo{font-size:13px}nav a{padding:12px 0}.ev{gap:26px}.ev li:nth-child(n+5) img{display:none}.ev li:nth-child(n+5){border-top:1px solid #3A5288;padding-top:14px}.ev li:nth-child(n+6){margin-top:-12px}.hero{min-height:640px;background-position:74% 100%}.ev,.more,.plan{grid-template-columns:1fr}.do{gap:24px 18px}.more{margin-top:36px}.nums div{gap:12px}.tottori{background:linear-gradient(rgba(6,22,34,.84),rgba(6,22,34,.7)),url(img/land.jpg) 50% 50%/cover}
- .arch{display:none}.steps{display:flex!important}}
-.steps{display:none;flex-direction:column;gap:8px;margin:28px 0 0;padding:0;list-style:none;text-align:center;font-weight:700}.steps li{padding:14px;border-radius:12px;background:#EEF3FA}.steps .me{background:var(--navy);color:#fff}
+ .bridge{border-radius:12px}.bridge img{aspect-ratio:4/3;object-position:51% 50%}.bridge .me{top:16%}.bridge figcaption .l,.bridge figcaption .r{position:static;display:block;padding:14px 18px;text-align:left;background:var(--navy);text-shadow:none}.bridge .r{border-top:1px solid #3A5288}.bridge b{font-size:18px}.bridge .cr{top:8px;bottom:auto;right:12px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 
@@ -110,13 +112,8 @@ footer{background:#050b1c;color:var(--sky);font-size:14px;line-height:1.8;paddin
 
 <section id="next"><div class="w"><h2>グロービスから、地域へも。</h2>
 <p class="lead">いまはグロービスの仲間を中心に活動しています。今後は、ビジネスと宇宙をつなぐ架け橋として、自治体や地域の企業の皆さまと一緒に開くイベントも検討していきます。</p>
-<svg class="arch" viewBox="0 0 1100 250" role="img" aria-label="ビジネスの学び手と、宇宙の現場・地域を、宇宙ビジネス研究会が橋になってつなぐ図">
-<path d="M150 178C330 20 770 20 950 178" fill="none" stroke="#0B1F4A" stroke-width="12" stroke-linecap="round"/>
-<path d="M60 184H1040" stroke="#C9D5E8" stroke-width="3"/>
-<g stroke="#0B1F4A" stroke-width="3"><path d="M250 113V184M350 77V184M450 62V184M550 59V184M650 62V184M750 77V184M850 113V184"/></g>
-<circle cx="150" cy="180" r="15" fill="#1463F3"/><circle cx="950" cy="180" r="15" fill="#1463F3"/><circle cx="550" cy="59" r="13" fill="#FF5A36"/>
-<text x="550" y="30">宇宙ビジネス研究会</text><text x="150" y="222">ビジネスの学び手</text><text class="s" x="150" y="246">グロービスの在校生・卒業生</text><text x="950" y="222">宇宙の現場と地域</text><text class="s" x="950" y="246">宇宙の企業・自治体・地域の会社</text></svg>
-<ul class="steps"><li>ビジネスの学び手</li><li class="me">宇宙ビジネス研究会がつなぐ</li><li>宇宙の現場と地域</li></ul>
+<figure class="bridge"><img src="img/bridge.jpg" alt="夜明けの海にかかる光の橋。都市と地域の両側から人が歩いてきて、橋の上で出会う" width="1920" height="1080" loading="lazy">
+<figcaption><span class="me">宇宙ビジネス研究会</span><span class="l"><b>ビジネスの学び手</b>グロービスの在校生・卒業生</span><span class="r"><b>宇宙の現場と地域</b>宇宙の企業・自治体・地域の会社</span></figcaption><small class="cr">イメージ（Canva AIで作成）</small></figure>
 <ul class="plan"><li><h3>一緒に学ぶ</h3><p>自治体や地域の企業の方と、宇宙の使い道を学ぶ勉強会。</p></li><li><h3>人がつながる</h3><p>都市で働く人と、地域で挑戦する人が出会う交流会。</p></li><li><h3>現地を訪ねる</h3><p>宇宙に取り組む地域を実際に訪ね、現場の話を聞く見学会。</p></li></ul>
 <p class="nb">いずれも検討中の企画です。日程が決まりしだい、このページでお知らせします。</p></div></section>
 
