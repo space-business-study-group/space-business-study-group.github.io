@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>Space Business Study Group（宇宙ビジネス研究会）</title>
+<meta name="description" content="グロービス経営大学院の公認クラブ「宇宙ビジネス研究会」のホームページ。ビジネスと宇宙をつなぐ架け橋として、勉強会・交流会・見学会を開いています。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Ccircle cx=%2720%27 cy=%2720%27 r=%2719%27 fill=%27%23050b1c%27/%3E%3Cpath d=%27M9 24a11 11 0 0 1 22 0z%27 fill=%27%23F6A623%27/%3E%3Cpath d=%27M4 27c8-5 24-5 32 0%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%272.4%27/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Noto Sans JP";font-weight:400;font-display:swap;src:url(fonts/noto-sans-jp-400.woff2) format("woff2")}
+@font-face{font-family:"Noto Sans JP";font-weight:700;font-display:swap;src:url(fonts/noto-sans-jp-700.woff2) format("woff2")}
+@font-face{font-family:"Noto Sans JP";font-weight:900;font-display:swap;src:url(fonts/noto-sans-jp-900.woff2) format("woff2")}
+:root{color-scheme:light;--navy:#0B1F4A;--ink:#0A1428;--sub:#56657F;--line:#C9D5E8;--blue:#1463F3;--dawn:#FF5A36;--sky:#B9CBEA}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.8 "Noto Sans JP","Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;font-feature-settings:"palt";overflow-x:clip;word-break:auto-phrase}
+.w{max-width:1180px;margin:0 auto;padding-inline:clamp(18px,4vw,40px)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(38px,6.4vw,72px);line-height:1.22;font-weight:900;text-wrap:balance}
+h2{font-size:clamp(28px,3.8vw,44px);line-height:1.32;font-weight:900;text-wrap:balance}
+h3{font-size:21px;line-height:1.45;font-weight:700}
+.lead{font-size:clamp(17px,1.7vw,20px);max-width:34em;margin-top:18px}
+a{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:3px solid #86B4FF;outline-offset:3px;border-radius:4px}
+section{padding-block:clamp(64px,9vw,120px)}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:26px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:#0F52CC}.btn.line{background:none;border:2px solid currentColor;color:#fff}
+
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+header .w{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:700;line-height:1.25;font-size:15px;margin-right:auto}
+.logo svg{width:40px;height:40px;flex:none}.logo small{display:block;font-weight:400;font-size:13px;color:var(--sky)}
+nav{display:flex;gap:4px}nav a{color:#fff;text-decoration:none;font-size:15px;padding:12px;white-space:nowrap}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+
+.hero{position:relative;color:#fff;background:#0a1230 url(img/hero.jpg) 62% 100%/cover;min-height:min(86vh,780px);display:flex;padding-block:clamp(56px,9vw,120px)}
+.hero .w{width:100%}.hero p{font-size:clamp(17px,1.9vw,21px);max-width:27em;margin-top:22px;line-height:1.75;text-shadow:0 1px 14px rgba(6,12,34,.7)}
+.go{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.cr{position:absolute;right:16px;bottom:10px;font-size:13px;color:#fff;text-shadow:0 1px 6px #000}
+
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(36px,6vw,88px);align-items:start}
+.nums{margin:0;display:grid;gap:0}
+.nums div{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}.nums div:first-child{border-top:1px solid var(--line)}
+.nums dt{order:2;color:var(--sub);font-size:16px;line-height:1.55}.nums dd{margin:0;font-weight:900;font-size:clamp(42px,5vw,60px);line-height:1;color:var(--navy);white-space:nowrap;min-width:3.3em}.nums i{font-style:normal;font-size:.42em;margin-left:3px}
+.do{list-style:none;margin:clamp(44px,6vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.do svg{width:52px;height:52px;fill:none;stroke:var(--blue);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.do p{color:var(--sub);font-size:16px;line-height:1.7;margin-top:6px}
+
+.past{background:var(--navy);color:#fff}
+.feat{display:grid;grid-template-columns:1.35fr 1fr;margin-top:44px;background:#132C63;border-radius:14px;overflow:hidden}
+.feat img{width:100%;height:100%;min-height:270px;object-fit:cover;display:block}.feat div{padding:clamp(24px,3vw,40px)}
+.when{color:var(--sky);font-size:15px;line-height:1.6}.feat h3{font-size:clamp(23px,2.4vw,30px);margin:8px 0 12px}
+.ev{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:36px 26px}
+.ev img{width:100%;aspect-ratio:16/8;object-fit:contain;border-radius:10px;display:block;margin-bottom:14px;background:#0a1230}
+.ev h3{font-size:18px;margin-top:4px}
+.card{display:flex;flex-direction:column;justify-content:center;gap:6px;aspect-ratio:16/8;border-radius:10px;margin-bottom:14px;padding:0 26px;background:radial-gradient(130% 150% at 100% 130%,#1463F3 0,#1A3C86 38%,#132C63 62%)}.card b{font-size:34px;font-weight:900;line-height:1.1}.card span{font-size:17px;color:var(--sky)}
+.ev li:first-child{grid-column:1/-1}.ev li:first-child img{aspect-ratio:960/171}.ev li:first-child h3{font-size:21px}
+.more{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 26px}.more li{border-top:1px solid #3A5288;padding:14px 0;line-height:1.6}
+
+.tottori{position:relative;color:#fff;background:linear-gradient(90deg,rgba(6,22,34,.9) 0,rgba(6,22,34,.74) 48%,rgba(6,22,34,.2) 100%),url(img/land.jpg) 50% 50%/cover}
+.tottori .in{max-width:660px}
+.ties{list-style:none;margin:34px 0 0;padding:0}.ties li{position:relative;padding:0 0 22px 34px}.ties li::before{content:"";position:absolute;left:0;top:9px;width:14px;height:14px;border-radius:50%;background:#fff}.ties li::after{content:"";position:absolute;left:6px;top:26px;bottom:-6px;width:2px;background:rgba(255,255,255,.5)}.ties li:last-child::after{display:none}.ties li:last-child::before{background:var(--dawn)}
+.ties b{display:block;font-size:19px;line-height:1.5}
+
+.arch{display:block;width:100%;height:auto;margin-top:40px}
+.arch text{font:700 21px "Noto Sans JP",sans-serif;fill:var(--ink);text-anchor:middle}.arch .s{font-weight:400;font-size:16px;fill:var(--sub)}
+.plan{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.plan li{border-top:4px solid var(--navy);padding-top:16px}.plan p{color:var(--sub);font-size:16px;margin-top:6px;line-height:1.75}
+.nb{margin-top:26px;color:var(--sub);font-size:15px}
+
+.fb{margin-top:22px;font-size:16px}.contact{position:relative;color:#fff;background:linear-gradient(90deg,rgba(5,11,28,.72),rgba(5,11,28,.5) 45%,rgba(5,11,28,.1)),url(img/dawn.jpg) 50% 62%/cover #050b1c}
+.contact address{font-style:normal;margin-top:26px;font-size:18px;line-height:1.9}.contact a:not(.btn){color:#fff}
+footer{background:#050b1c;color:var(--sky);font-size:14px;line-height:1.8;padding-block:28px}
+
+@media(max-width:960px){nav a:not(:last-child){display:none}.about,.feat{grid-template-columns:1fr}.do{grid-template-columns:1fr 1fr}.ev,.more{grid-template-columns:1fr 1fr}.feat img{min-height:0;aspect-ratio:16/8}}
+@media(max-width:620px){body{font-size:16px}header .w{gap:8px}.logo{font-size:14px;gap:9px}nav a{padding:12px 0}.ev{gap:26px}.ev li:nth-child(n+5) img{display:none}.ev li:nth-child(n+5){border-top:1px solid #3A5288;padding-top:14px}.ev li:nth-child(n+6){margin-top:-12px}.hero{min-height:640px;background-position:74% 100%}.ev,.more,.plan{grid-template-columns:1fr}.do{gap:24px 18px}.more{margin-top:36px}.nums div{gap:12px}.tottori{background:linear-gradient(rgba(6,22,34,.84),rgba(6,22,34,.7)),url(img/land.jpg) 50% 50%/cover}
+ .arch{display:none}.steps{display:flex!important}}
+.steps{display:none;flex-direction:column;gap:8px;margin:28px 0 0;padding:0;list-style:none;text-align:center;font-weight:700}.steps li{padding:14px;border-radius:12px;background:#EEF3FA}.steps .me{background:var(--navy);color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+
+<header><div class="w">
+<a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#050b1c" stroke="#3A5288"/><path d="M9 24a11 11 0 0 1 22 0z" fill="#F6A623"/><path d="M4 27c8-5 24-5 32 0" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="10" r="1.1" fill="#fff"/><circle cx="29" cy="9" r="1.1" fill="#fff"/></svg><span>Space Business Study Group<small>宇宙ビジネス研究会</small></span></a>
+<nav aria-label="ページ内の案内"><a href="#about">私たちについて</a><a href="#events">これまでのイベント</a><a href="#local">地域とのつながり</a><a href="#next">これから</a><a href="#contact">お問い合わせ</a></nav>
+</div></header>
+
+<div class="hero" id="top"><div class="w"><h1>ビジネスと宇宙を<br>つなぐ架け橋に。</h1>
+<p>宇宙ビジネス研究会は、グロービス経営大学院の公認クラブです。社会人の学び手が集まり、宇宙と宇宙ビジネスの勉強会や交流会を開いています。</p>
+<div class="go"><a class="btn" href="#events">これまでのイベント</a><a class="btn line" href="#local">自治体の皆さまへ</a></div></div>
+<small class="cr">砂丘と星空のイメージ（Canva AIで作成）</small></div>
+
+<section id="about"><div class="w">
+<div class="about"><div><h2>グロービスの仲間と、<br>宇宙を仕事の目で学ぶ。</h2>
+<p class="lead">2022年に、グロービス経営大学院で学ぶ有志が立ち上げました。ふだんの仕事も経験も違う人たちが、「宇宙」をきっかけに集まっています。</p>
+<p class="lead">専門の知識は要りません。宇宙が好きな人も、新しい事業の種を探している人も、同じ場で話せることを大切にしています。</p></div>
+<dl class="nums"><div><dt>立ち上げ。2026年で5年目に入りました</dt><dd>2022<i>年</i></dd></div><div><dt>Facebookグループのメンバー（2026年11月時点）</dt><dd>470<i>人</i></dd></div><div><dt>勉強会・見学会シリーズ「Space Power Night」の最新回（2026年11月）</dt><dd><i style="margin:0 6px 0 0">Day</i>18</dd></div></dl></div>
+<ul class="do">
+<li><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="9" width="40" height="26" rx="3"/><path d="M18 44h16M26 35v9M20 27l5-6 4 4 5-7"/></svg><h3>オンライン勉強会</h3><p>人工衛星の会社の財務分析、宇宙と地方創生など、毎回ひとつのテーマを学びます。</p></li>
+<li><svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="17" cy="18" r="7"/><circle cx="36" cy="20" r="6"/><path d="M5 42c0-8 5-13 12-13s12 5 12 13M31 31c8-3 16 2 16 11"/></svg><h3>リアル交流会</h3><p>宇宙に関わる企業の方を招き、仕事の話を直接聞ける夜を開いています。</p></li>
+<li><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M8 20a18 18 0 0 0 24 24zM20 32l12-12M26 44v4M16 48h20"/><circle cx="34" cy="18" r="3"/><path d="M36 8a10 10 0 0 1 8 8"/></svg><h3>現場の見学</h3><p>JAXA筑波宇宙センターの特別公開などを、家族も一緒に訪ねます。</p></li>
+<li><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M8 10h36v24H24l-9 9v-9H8z"/><path d="M16 19h20M16 26h13"/></svg><h3>情報の発信</h3><p>宇宙と宇宙ビジネスの話題を、クラブのFacebookグループで共有しています。</p></li></ul>
+</div></section>
+
+<section class="past" id="events"><div class="w"><h2>これまでのイベント</h2><p class="lead">勉強会・見学会シリーズ「Space Power Night（宇宙パワナイ）」と、リアル交流会の記録です。「Day」はシリーズの回数です。</p>
+<article class="feat"><img src="img/day10.jpg" alt="Space Power Night Day 10「宇宙×地方創生」の告知画像" width="960" height="419"><div><p class="when">2024年8月4日　オンライン　Day 10</p><h3>「宇宙×地方創生」<br>鳥取県庁の方を招いて</h3><p>星空と宇宙を生かした鳥取県の取り組みを伺い、地域と宇宙の関わり方を考えました。</p></div></article>
+<ul class="ev" id="ev"></ul>
+<ul class="more">
+<li><span class="when">2024年10月</span><br>JAXA筑波宇宙センターの特別公開を訪ねるツアー（クラブの自主企画）</li><li><span class="when">2024年6月</span><br>ISS（国際宇宙ステーション）のリアル</li><li><span class="when">2023年6月　Day 7</span><br>宇宙飛行士の選抜試験から考える、ビジネスで求められる資質</li><li><span class="when">2023年4月　Day 6</span><br>ゼロから分かる！宇宙ビジネスとの関わり方</li><li><span class="when">2023年1月　Day 5</span><br>横浜でのリアル会</li><li><span class="when">2022年10月　第3回</span><br>ISSのリアル</li></ul>
+</div></section>
+
+<section class="tottori" id="local"><div class="w"><div class="in"><h2>鳥取県とのご縁から、<br>地域へ。</h2>
+<p class="lead">宇宙の技術は、農業、防災、観光など、地域の仕事に近いところで使われ始めています。私たちは、鳥取県の方をお招きした勉強会をきっかけに、鳥取県をはじめとする自治体や地域の皆さまとの連携・交流を深めていきたいと考えています。</p>
+<ul class="ties"><li><b>2024年8月　「宇宙×地方創生」を開催</b>鳥取県庁の方に、県の取り組みをお話しいただきました。</li><li><b>代表は鳥取市の出身</b>オンラインと首都圏で開いてきた宇宙の学びの場を、ふるさとの鳥取ともつないでいきます。</li><li><b>とっとり宇宙産業ネットワークに入会を予定</b>鳥取県が事務局を務める、産学官の会員組織です。入会後は、会員の皆さまと学び合い、つながりを広げていきたいと考えています。</li></ul>
+</div></div><small class="cr">山里のイメージ（Canva AIで作成）</small></section>
+
+<section id="next"><div class="w"><h2>グロービスから、地域へも。</h2>
+<p class="lead">いまはグロービスの仲間を中心に活動しています。今後は、ビジネスと宇宙をつなぐ架け橋として、自治体や地域の企業の皆さまと一緒に開くイベントも検討していきます。</p>
+<svg class="arch" viewBox="0 0 1100 250" role="img" aria-label="ビジネスの学び手と、宇宙の現場・地域を、宇宙ビジネス研究会が橋になってつなぐ図">
+<path d="M150 178C330 20 770 20 950 178" fill="none" stroke="#0B1F4A" stroke-width="12" stroke-linecap="round"/>
+<path d="M60 184H1040" stroke="#C9D5E8" stroke-width="3"/>
+<g stroke="#0B1F4A" stroke-width="3"><path d="M250 113V184M350 77V184M450 62V184M550 59V184M650 62V184M750 77V184M850 113V184"/></g>
+<circle cx="150" cy="180" r="15" fill="#1463F3"/><circle cx="950" cy="180" r="15" fill="#1463F3"/><circle cx="550" cy="59" r="13" fill="#FF5A36"/>
+<text x="550" y="30">宇宙ビジネス研究会</text><text x="150" y="222">ビジネスの学び手</text><text class="s" x="150" y="246">グロービスの在校生・卒業生</text><text x="950" y="222">宇宙の現場と地域</text><text class="s" x="950" y="246">宇宙の企業・自治体・地域の会社</text></svg>
+<ul class="steps"><li>ビジネスの学び手</li><li class="me">宇宙ビジネス研究会がつなぐ</li><li>宇宙の現場と地域</li></ul>
+<ul class="plan"><li><h3>一緒に学ぶ</h3><p>自治体や地域の企業の方と、宇宙の使い道を学ぶ勉強会。</p></li><li><h3>人がつながる</h3><p>都市で働く人と、地域で挑戦する人が出会う交流会。</p></li><li><h3>現地を訪ねる</h3><p>宇宙に取り組む地域を実際に訪ね、現場の話を聞く見学会。</p></li></ul>
+<p class="nb">いずれも検討中の企画です。日程が決まりしだい、このページでお知らせします。</p></div></section>
+
+<section class="contact" id="contact"><div class="w"><h2>ご一緒できることを、<br>お聞かせください。</h2>
+<p class="lead">イベントの共催、登壇、見学の受け入れなど、自治体・企業・団体の皆さまからのご連絡をお待ちしています。</p>
+<address>Space Business Study Group（宇宙ビジネス研究会）<br>代表　田口 隼人　／　所在地　東京都<br>メール　<a href="mailto:hayato.taguchi.2021@globis.ac.jp">hayato.taguchi.2021@globis.ac.jp</a></address>
+<div class="go"><a class="btn" href="mailto:hayato.taguchi.2021@globis.ac.jp">メールで問い合わせる</a></div><p class="fb">グロービスの在校生・卒業生の方は、<a href="https://www.facebook.com/groups/569801294571652/">クラブのFacebookグループ</a>へ。</p></div><small class="cr">地球の夜明けのイメージ（Canva AIで作成）</small></section>
+
+<footer><div class="w">© Space Business Study Group（宇宙ビジネス研究会）<br>このサイトはクラブが運営し、内容はクラブの責任で載せています。グロービス経営大学院、鳥取県、JAXAの公式サイトではなく、各団体の後援や推薦を示すものでもありません。<br>このサイトは GitHub Pages で公開しています。GitHub が、安全のために閲覧者のIPアドレスを記録することがあります。</div></footer>
+
+<script>{
+const E=[["tsukuba2026","2026年11月28日　つくば　Day 18","JAXA筑波宇宙センターの特別公開を訪ねる見学会（クラブの自主企画）","画像はイメージです"],["","2026年8月22日　オンライン　Day 17","日本の人工衛星スタートアップ3社分析　財務分析編"],["","2026年7月26日　オンライン　Day 16","日本の人工衛星スタートアップ3社分析　概要編"],["day15","2026年5月10日　オンライン　Day 15","ウチュウビジネストハナニカ？"],["beyond2025","2025年9月18日　東京・日本橋","BEYOND GRAVITY NIGHT　宇宙ビジネスクラブ リアル交流会"],["day12","2025年2月2日　オンライン　Day 12","宇宙スタートアップエコシステム構築の軌跡"],["meetup2023","2023年10月5日　東京・日本橋","SPACE MEETUP NIGHT　宇宙関連企業との交流会"]];
+document.getElementById("ev").innerHTML=E.map(([i,w,t,n])=>`<li>${i?`<img src="img/${i}.jpg" alt="${t}の${n?"イメージ画像":"告知画像"}" loading="lazy">`:`<div class="card" aria-hidden="true"><b>${w.split("　").pop()}</b><span>${t.split("　").pop()}</span></div>`}<p class="when">${w}</p><h3>${t}</h3>${n?`<p class="when">${n}</p>`:""}</li>`).join("");
+}</script></body></html>
