@@ -130,13 +130,13 @@ footer{background:#050b1c;color:var(--sky);font-size:14px;line-height:1.8;paddin
 <address>Space Business Study Group（宇宙ビジネス研究会）<br>代表　田口 隼人　／　所在地　千葉県<br>メール　<a href="mailto:hayato.taguchi.2021@globis.ac.jp">hayato.taguchi.2021@globis.ac.jp</a></address>
 <div class="go"><a class="btn" href="mailto:hayato.taguchi.2021@globis.ac.jp">メールで問い合わせる</a></div><p class="fb"><a href="https://www.facebook.com/groups/569801294571652/">クラブのFacebookグループ</a>へのご参加は基本的にグロービスの在校生・卒業生の方のみとさせていただいています。ご了承ください。</p></div></section>
 
-<dialog id="pop" aria-labelledby="pt"><div class="x"><button type="button" aria-label="閉じる" data-x>×</button></div><img id="pi" alt="" width="1280" height="640"><div class="in"><p class="when" id="pw"></p><h3 id="pt"></h3><p id="pd"></p><ul id="pl"></ul><p class="note" id="pn"></p><button type="button" class="btn shut" data-x>閉じる</button></div></dialog>
+<dialog id="pop" aria-labelledby="pt"><div class="x"><button type="button" aria-label="閉じる" data-x>×</button></div><img id="pi" alt="" width="1280" height="640"><div class="in"><p class="when" id="pw"></p><h3 id="pt"></h3><p id="pd"></p><ul id="pl"></ul><button type="button" class="btn shut" data-x>閉じる</button></div></dialog>
 
-<footer><div class="w">© Space Business Study Group（宇宙ビジネス研究会）<br>このサイトはクラブが運営し、内容はクラブの責任で載せています。グロービス経営大学院、鳥取県、JAXAの公式サイトではなく、各団体の後援や推薦を示すものでもありません。<br>このサイトのイメージ画像はAIで作成しています。イベントの画像はクラブの告知画像に手を加えたものかAIで作成した絵をもとにしたイメージです。告知画像にもAIで作成した絵を含むものがあります。実際の会場や参加者の写真ではありません。<br>このサイトは GitHub Pages で公開しています。GitHub が、安全のために閲覧者のIPアドレスを記録することがあります。</div></footer>
+<footer><div class="w">© Space Business Study Group（宇宙ビジネス研究会）<br>このサイトはクラブが運営し、内容はクラブの責任で載せています。グロービス経営大学院、鳥取県、JAXAの公式サイトではなく、各団体の後援や推薦を示すものでもありません。<br>このサイトのイメージ画像はAIで作成しています。イベントの画像にはAIで作成したイメージとクラブの告知画像を加工したものがあります。告知画像にもAIで作成した絵を使ったものがあります。実際の施設や参加者の写真ではありません。<br>このサイトは GitHub Pages で公開しています。GitHub が、安全のために閲覧者のIPアドレスを記録することがあります。</div></footer>
 
 <script>{
-// 新しい回は一番上に足す（.webp は透明の重ね絵で、下に同じ名前の .jpg を敷く）：[画像, 日付, 場所, 回数, 題名, 概要, [内容], 画像の注記]
-const I="画像はAIで作成したイメージです。実際の施設や参加者の写真ではありません。";
+// 新しい回は一番上に足す（.webp は透明の重ね絵で、下に同じ名前の .jpg を敷く）：[画像, 日付, 場所, 回数, 題名, 概要, [内容], AIの絵ならI]
+const I=1; // AIで作成した絵の印（画像の説明に使う。注記はページの一番下にまとめた）
 const E=[
 ["day18.webp","2026年11月28日","茨城県つくば市","Day 18","JAXA筑波宇宙センター 特別公開の見学会","特別公開に合わせてクラブが自主的に企画した見学会です。ご家族やご友人も一緒に参加できる回として開きました。",["見学前に見どころを学ぶ講座","参加者どうしのランチ交流","特別公開の見学"],I],
 ["day17.jpg","2026年8月22日","オンライン","Day 17","SPACE & FINANCE 財務分析編","日本発の人工衛星スタートアップ3社を財務の面から読み解きました。グロービスで学ぶフレームワークを使って宇宙ビジネスの収益の姿を考えた回です。",["3社の財務諸表の読み方","黒字化までの道筋","打上げや衛星開発の資金のまかない方"]],
@@ -144,7 +144,7 @@ const E=[
 ["day15.jpg","2026年5月10日","オンライン","Day 15","ウチュウビジネストハナニカ？","初めての方に向けた宇宙ビジネスの入門講座です。成長市場の全体像と未来を一緒に学びました。",["宇宙ビジネスの市場規模と種類","これまでの流れと最近の動き","少人数に分かれての交流"]],
 ["beyond2025.jpg","2025年9月18日","東京・日本橋","","BEYOND GRAVITY NIGHT","「MBA生が拓く宇宙ビジネスのミライ」をテーマにしたリアル交流会です。宇宙業界で働くグロービス生の話を聞いたあと軽食を囲んで語り合いました。",["宇宙業界で働く人のショートピッチ","業界に入ったきっかけやMBAの学びの生かし方を聞く座談会","参加者どうしの交流"]],
 ["day13.jpg","2025年6月8日","オンライン","Day 13","宇宙×デザイン 月面での生活をデザインする","デザイン思考を使って月面での暮らしを考えるワークショップです。人を中心に考える進め方を体験しました。",["人間中心設計とデザイン思考の紹介","月面で暮らす人の困りごとを考える","アイデアを形にして発表"]],
-["day12.jpg","2025年2月2日","オンライン","Day 12","宇宙スタートアップエコシステム構築の軌跡","宇宙スタートアップを支える仕組みがどのように作られてきたのかを学びました。",["宇宙ビジネスコンテストの立ち上げと運営","起業を後押しするアクセラレータープログラム","支援の現場から見た歩み"]],
+["day12.webp","2025年2月2日","オンライン","Day 12","宇宙スタートアップエコシステム構築の軌跡","宇宙スタートアップを支える仕組みがどのように作られてきたのかを学びました。",["宇宙ビジネスコンテストの立ち上げと運営","起業を後押しするアクセラレータープログラム","支援の現場から見た歩み"],I],
 ["tour2024.jpg","2024年10月26日","茨城県つくば市","","JAXA筑波宇宙センター 特別公開を訪ねるツアー","特別公開に合わせてクラブが自主的に企画したツアーです。ご家族で参加した方もいて一緒に見学しました。",["見どころの紹介と質疑応答","ランチでの懇親会","特別公開の見学"],I],
 ["day10.jpg","2024年8月4日","オンライン","Day 10","「宇宙×地方創生」鳥取県庁の方を招いて","宇宙を活用してどのように地方創生に取り組んできたのかを鳥取県庁の方に伺いました。地域と宇宙の関わり方を考えた回です。",["星空と宇宙を生かした地域の活性化","鳥取砂丘を活用した月面実証フィールド"]],
 ["day9.webp","2024年6月2日","オンライン","Day 9","ISS（国際宇宙ステーション）のリアル 2024","国際宇宙ステーションの今を学ぶ勉強会です。2022年10月の回に続いて取り上げました。",[],I],
@@ -163,7 +163,7 @@ h+=`<li><button type="button" data-i="${i}" aria-haspopup="dialog"><img src="img
 $("ev").innerHTML=h+"</ul>";
 $("ev").addEventListener("click",v=>{const b=v.target.closest("button");if(!b)return;const e=E[b.dataset.i];
 $("pi").src=`img/${e[0]}`;$("pi").className=/webp/.test(e[0])?"lay":"";$("pi").style.backgroundImage=/webp/.test(e[0])?`url(img/${e[0].replace("webp","jpg")})`:"";$("pi").alt=alt(e);$("pw").textContent=w(e);$("pt").textContent=e[4];$("pd").textContent=e[5];
-$("pl").innerHTML=e[6].map(t=>`<li>${t}</li>`).join("");$("pl").hidden=!e[6].length;$("pn").textContent=e[7]||"";$("pn").hidden=!e[7];
+$("pl").innerHTML=e[6].map(t=>`<li>${t}</li>`).join("");$("pl").hidden=!e[6].length;
 pop.showModal();pop.scrollTop=0;document.documentElement.style.overflow="hidden"});
 pop.addEventListener("click",v=>{if(v.target===pop||v.target.closest("[data-x]"))pop.close()});
 pop.addEventListener("close",()=>{document.documentElement.style.overflow=""});
